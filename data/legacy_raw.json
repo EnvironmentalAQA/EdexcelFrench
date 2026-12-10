@@ -1,0 +1,2045 @@
+[
+ {
+  "unit": "6FR02",
+  "series": "JUN12",
+  "qp": "LEG-6FR02-QP-JUN12.pdf",
+  "ms": "LEG-6FR02-MS-JUN12.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6FR02-JUN12-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, M. Bernard, président de cette organisation, décrit la situation. Cochez la bonne réponse. Les gens concernés cherchent de l’aide… A fréquemment B chaque année C pour la première fois (ii) Le gouvernement s’occupe des demandes à… A court terme B moyen terme C long terme (iii) Les gens veulent savoir s’ils ont le droit de… A reconstruire leur habitation B retrouver leur habitation C revendre leur habitation (iv) Selon M. Bernard, cette catastrophe a surtout touché les habitants sur le plan… A physique B émotionnel C financier Passage 2 – Les jeunes et l’alcool"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR02-JUN12-01.png",
+    "size": [
+     794,
+     818
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR02-JUN12-01-ms.png",
+    "ms_size": [
+     689,
+     287
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, on discute des jeunes et de leur consommation d’alcool. Cochez les 4 bonnes réponses. A Les jeunes ont tendance à boire de plus en plus d’alcool. B La surconsommation d’alcool par les jeunes affecte la sécurité routière. C Les jeunes consomment autant d’alcool qu’il y a cinq ans. D La consommation excessive d’alcool concerne uniquement les garçons. E Les jeunes ne conduisent jamais en état d’ivresse. F Boire de l’alcool quand on est jeune favorise une consommation raisonnable plus tard. G Les filles s’enivrent tout autant que les garçons. H Une consommation excessive d’alcool est plus probable chez ceux qui boivent de l’alcool quand ils sont jeunes. Passage 3 – Mener une vie qui respecte la terre"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6FR02-JUN12-02.png",
+    "size": [
+     794,
+     627
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR02-JUN12-02-ms.png",
+    "ms_size": [
+     689,
+     73
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Dans ce passage, il s’agit de Pierre Rabhi, le pionnier de l’agriculture écologique. Complétez les phrases suivantes selon le sens du passage en choisissant un mot ou une expression ci-dessous. Pour bien respecter la terre, Pierre Rabhi croit qu’on devrait",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "polluée, il y a des répercussions importantes sur (b) ....................................................................... . Certaines avancées technologiques mentionnées (c) ....................................................................... l’environnement. L’espèce humaine est en train de détruire certains animaux, ce qui"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "menacent la santé assure préserver protègent met en péril l’économie remplacer Passage 4 – La vie scolaire dans un lycée français à Madagascar"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6FR02-JUN12-03.png",
+    "size": [
+     794,
+     578
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR02-JUN12-03-ms.png",
+    "ms_size": [
+     1010,
+     343
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Dans ce passage, il s’agit du lycée français d’Ambatobe à Madagascar. Répondez aux questions en français .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Qui n’est pas obligé de passer un examen pour être accepté au lycée français d’Ambatobe ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Qu’est-ce qui permet au lycée de bien placer les élèves au niveau approprié s’ils ne viennent pas du système français ?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Comment les élèves peuvent-ils s’équiper pour une carrière dans l’économie ?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Monsieur Herz, que dit-il au sujet du latin, du grec et des langues vivantes ?"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Le malgache, la langue parlée à Madagascar : qui est obligé de l’étudier ? (ii) qui n’est pas obligé de le faire ?"
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Que fait la majorité des élèves après le bac ? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6FR02-JUN12-04.png",
+    "size": [
+     794,
+     650
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN12-04-ms.png",
+    "ms_size": [
+     1010,
+     2235
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Lisez les passages et répondez aux questions : Passage 5 Les filles ! Voici les meilleurs plans pour draguer les garçons Robert Je déteste attendre le bus, mais si une fille venait me parler à l’arrêt de bus, qu’elle me fasse un sourire, ou qu’elle me dise un petit mot gentil, ça changerait tout ! Le coin de la rue ou le centre commercial constituent également d’excellents terrains de drague, même une balade en ville offre pas mal d’occasions de rencontrer des garçons. Pour un premier contact, une fille peut lui demander son chemin, où se trouve telle ou telle boutique, ou s’il connaît un café sympa. Benjamin Mon terrain préféré, c’est la terrasse du café. Il n’y a pas de musique forte, alors tu n’as pas à hurler quand tu parles avec la fille. Si elle vient à ma table, et me propose de partager une glace avec elle, je fonds immédiatement ! Christophe Des filles viennent nous regarder au skatepark. Un petit compliment sur ma technique suffirait à engager la conversation. Même si ça n’allait pas plus loin, ce serait un début. Paul J’adore l’ambiance au cinéma. Près du distributeur de pop- corn, c’est le coin idéal pour faire des rencontres ! Moi, ça m’est déjà arrivé qu’une fille vienne me voir en sortant de la salle de projection pour me demander ce que j’avais pensé du film. Chacune des affirmations suivantes correspond à ce que dit une des personnes. Cochez la bonne case. A B C D Robert Benjamin Christophe Paul Une fille pourrait interroger un garçon pour lui demander des renseignements sur la ville. (ii) Une discussion sur ce qu’ils ont regardé tous les deux pourrait faciliter le contact. (iii) Une fille peut rencontrer des garçons en empruntant les transports en commun. (iv) S’il y a trop de bruit, c’est difficile d’engager une conversation. Une fille pourrait parler à un garçon à propos de ce qu’elle l’a observé faire. Passage 6 Pauline Delpech, ex-anorexique devenue auteure J’avais 15 ans. Suite à une rupture amoureuse, j’ai cessé de m’alimenter. Je m’habillais dans de longs et amples vêtements. J’étais devenue une sombre petite fille timide, sans amis, fumant cigarette sur cigarette. Tout ce que je voulais, c’était être quelqu’un d’autre. Du coup, mes parents étaient déroutés et effrayés. Ils ne comprenaient pas. On se disputait. Désespérés, ils criaient, et moi, folle de rage, je hurlais. À 20 ans j’ai été hospitalisée à cause de l’anorexie. Là, j’ai commencé à écrire : l’Inspecteur Barnabé, le héros de mes trois romans, est né. Il est un peu sombre, marqué par la vie et ses épreuves de la Première Guerre mondiale. Ce personnage imaginaire m’a débarrassée de beaucoup de noirceur. Enfin, j’ai terminé ma trilogie de romans. Aujourd’hui, je prête beaucoup d’attention à mon corps en faisant du sport, et en mangeant sainement ; je ne fume plus, ne me drogue pas et ne bois pas d’alcool. Et j’adore recevoir des compliments."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6FR02-JUN12-05.png",
+    "size": [
+     794,
+     2071
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6FR02-JUN12-05-ms.png",
+    "ms_size": [
+     1010,
+     367
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Read the passage and answer the questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "How did Pauline conceal the fact that she was not eating?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "According to the first paragraph, apart from her being withdrawn and friendless, how do we know that Pauline was not happy?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What shows that Pauline and her parents misunderstood each other?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "How did Pauline’s writing of fiction help her?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What is Pauline’s general attitude to her health now? Passage 7 C’est la fin des bistrots de campagne en France Cela fait trente-quatre ans que Liana Duclos tient le petit café-épicerie de Selles en Normandie. Trente-quatre ans qu’elle sert cafés et apéritifs à ses clients du bar, qu’elle vend pain et autres produits de première nécessité. Aujourd’hui elle a décidé de mettre la clé sous la porte. Liana : « Cela fait six ans que le chiffre d’affaires est en chute libre. Malgré quelques habitués toujours fidèles qui viennent chez moi boire un ou deux cafés le matin et deux ou trois pastis le soir, la partie bar n’est plus profitable depuis longtemps ». La faute aux contrôles alcoolémies sur les routes de plus en plus répressifs ? Pas seulement : la société a changé. Liana croit que les jeunes boivent autant qu’avant mais restent chez eux. Les mœurs ont évolué : à la campagne, les gens se reçoivent les uns chez les autres, et aujourd’hui, les cafés traditionnels n’existent plus que grâce aux habitués de longue date : les anciens. Il est loin le temps où le café pouvait ouvrir jusqu’à une heure du matin, où Liana servait des cafés aux parents qui, après avoir laissé leurs enfants à l’école le matin, s’arrêtaient prendre un petit café en rentrant. Liana se souvient aussi des chasseurs qui se donnaient rendez-vous au bistrot avant de partir dans les bois, des après-midi avec les anciens qui jouaient aux dominos. À cette époque aussi, surtout l’été, les résidents des maisons secondaires du village venaient faire leur petit tour au café-épicerie. Aujourd’hui, Liana ne les voit plus. Avant, elle connaissait tout le monde dans le village. Maintenant quand des livreurs s’arrêtent à l’épicerie parce qu’ils cherchent où habite quelqu’un, elle ne peut pas toujours les aider. Ces dernières années, la partie épicerie et dépôt de pain a pu aider à survivre, mais l’activité de l’épicerie a aussi fortement chuté. Les prix sont plus chers qu’en supermarché, et le village de Selles n’est qu’à sept kilomètres de la ville de Pont- Audemer. Tout le monde a sa propre voiture aujourd’hui, alors même pour des produits de première nécessité, on préfère aller en ville. Dommage pour le commerce que Liana tient depuis plus de trente ans."
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "L-6FR02-JUN12-06.png",
+    "size": [
+     794,
+     1219
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6FR02-JUN12-06-ms.png",
+    "ms_size": [
+     1010,
+     1657
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Répondez en français aux questions suivantes, en utilisant le plus possible vos propres mots.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Les clients, que peuvent-ils faire au café-épicerie de Liana Duclos ? Donnez deux détails."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Quelle sera la conséquence du fait que son chiffre d’affaires est « en chute libre » ?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Est-ce qu’elle a perdu tous ses clients du bar ? Expliquez votre réponse."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Où retrouve-t-on plutôt ses amis aujourd’hui ?"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Donnez deux groupes de gens qui fréquentaient le café-bar dans le passé."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Pourquoi Liana ne peut-elle pas toujours aider un livreur qui lui demande l’adresse d’un habitant du village ?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "Pourquoi certains villageois préfèrent-ils aller au supermarché à sept kilomètres à la ville de Pont-Audemer ? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "L-6FR02-JUN12-07.png",
+    "size": [
+     794,
+     619
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6FR02-JUN12-07-ms.png",
+    "ms_size": [
+     1010,
+     1941
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN12-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Passage 8 Les transports en commun : une alternative à la voiture dans les grandes villes ? Tramway, métro, bus sont tous une alternative à la voiture. Préférer ces transports en commun, c’est préserver la qualité de l’air. Une voiture pollue dix à vingt fois plus qu’un bus par personne transportée. À Paris, la vitesse moyenne du métro est de 27 km/h et celle de la voiture de 18 km/h. Le vélo est bénéfique pour la santé et permet de sauvegarder l’environnement. Les municipalités mettent de plus en plus de vélos gratuits à la disposition des habitants. Vous écrivez un article pour discuter le transport dans les grandes villes. Écrivez entre 200 et 220 mots en français . Vous devez mentionner les points suivants : t Si vous empruntez régulièrement les transports en commun t Si vous croyez que proposer des vélos gratuits est une bonne initiative t Une raison possible pour laquelle certains continueraient à utiliser la voiture dans les grandes villes t À part les vélos gratuits , comment on pourrait encourager les gens à ne pas utiliser la voiture en ville TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6FR02-JUN12-08.png",
+    "size": [
+     794,
+     682
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6FR02-JUN12-08-ms.png",
+    "ms_size": [
+     689,
+     463
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR02",
+  "series": "JUN13",
+  "qp": "LEG-6FR02-QP-JUN13.pdf",
+  "ms": "LEG-6FR02-MS-JUN13.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6FR02-JUN13-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, il s’agit d’une fête folklorique en Suisse qui a lieu cette année pour la trente-septième fois. Cochez la bonne réponse. Le gros succès de la fête cette année est en partie grâce… A à la publicité B aux nouveaux transports en commun C au beau temps (ii) La culture folklorique… A laisse les jeunes Fribourgeois indifférents B décourage les jeunes Fribourgeois C attire les jeunes Fribourgeois (iii) Les artistes viennent à la fête… A pour gagner de l’argent B uniquement pour être sur scène C pour faire des connaissances (iv) Selon le passage, cet après-midi, la fête… A finira B sera télévisée C commencera 2 Passage 2 - Panne des inspecteurs du permis de conduire"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR02-JUN13-01.png",
+    "size": [
+     879,
+     923
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN13-01-ms.png",
+    "ms_size": [
+     1010,
+     159
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, on parle de la difficulté d’obtenir le permis de conduire en Creuse. Cochez les 4 bonnes réponses. A On peut facilement se passer d’une voiture en Creuse. B Les inspecteurs sont partis en vacances en même temps. C La population de la Creuse dépend énormément de la voiture. D Des problèmes de santé ont fini par empêcher les inspecteurs de la Creuse de travailler. E L’un des inspecteurs a travaillé pendant un certain temps sans collègue. F Des inspecteurs qui travaillent d’habitude près du département de la Creuse assureront le service. G Un nouveau collègue est venu aider le deuxième inspecteur. H On formera de nouveaux inspecteurs pour répondre aux besoins. Passage 3 - Les bonnes habitudes alimentaires"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6FR02-JUN13-02.png",
+    "size": [
+     879,
+     702
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN13-02-ms.png",
+    "ms_size": [
+     1010,
+     147
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Dans ce passage, il s’agit de bonnes habitudes alimentaires. Complétez les phrases suivantes selon le sens du passage en choisissant un mot ou une expression ci-dessous. Si on préfère les plats dont les ingrédients sont (a) ........................................................................................... , on préserve les qualités des aliments. On cite la cuisine chinoise, où l’on fait cuire la nourriture en petits morceaux, comme un moyen (b) ........................................................................................... de préparer des repas sains. La bonne digestion dépend surtout de la",
+    "subs": [
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "également à la température de ce qu’on consomme, puisque prendre des choses très froides (d) ........................................................................................... le corps. stresse quantité fortifie bien réchauffés parfait peu cuits économique combinaison 4 Passage 4 - Les difficultés du logement étudiant en France"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6FR02-JUN13-03.png",
+    "size": [
+     879,
+     687
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN13-03-ms.png",
+    "ms_size": [
+     1010,
+     307
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Dans ce passage, il s’agit des problèmes qu'ont les étudiants qui cherchent un logement. Répondez aux questions en français .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Qui risque de se retrouver à la rue en octobre ?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Que peut faire un parent qui veut aider son enfant à trouver un logement ?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Depuis hier, que peut faire un étudiant sans caution ?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Dans quelles circonstances un étudiant a-t-il moins de possibilités d’obtenir une chambre universitaire ?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Que devrait faire un étudiant s’il logeait chez une personne âgée ?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Que font 62 % des agences ? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6FR02-JUN13-04.png",
+    "size": [
+     879,
+     661
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6FR02-JUN13-04-ms.png",
+    "ms_size": [
+     1010,
+     2852
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Lisez les passages et répondez aux questions : Passage 5 - Quelques suggestions pour sauver la terre par des gestes au quotidien Sarah La terre mère nous nourrit et nous chérit. En retour : pas de cigarettes ou de papiers jetés par la fenêtre de la voiture, pas d’engrais chimiques quand nous cultivons les légumes, pas de fruits exotiques transportés de loin en plein hiver. David Préservons notre environnement en n’utilisant plus les sacs en plastique, en demandant que les emballages soient réduits, que les médicaments soient donnés en dose personnelle. Dégrader la qualité de la vie ou l’améliorer par de petits gestes comme ramasser les sacs et papiers qui traînent, ne pas gaspiller l’eau – à nous de décider ! Eliane Il faudrait encourager le reboisement des forêts pour lutter contre la sécheresse, encourager les paysans qui produisent bio en achetant leurs produits, redécouvrir des produits sains et savoureux en acceptant de payer plus pour de la qualité. Jean Petits ou grands, les engagements pour sauver la terre ne sont pas synonymes de vie austère ou de retour au temps de la lampe à huile. Ils témoignent, au contraire, d’une grande ouverture d’esprit, surtout, du bonheur à se faire du bien. J’admets qu’il est plus facile de donner des leçons aux autres que d’agir soi-même. Il faut agir vite sur notre quotidien ! 6 Chacune des affirmations suivantes correspond à ce que dit une des personnes. Cochez la bonne case. A B C D Sarah David Eliane Jean Il ne faut pas éliminer tous les plaisirs, mais il ne faut pas non plus être hypocrite. (ii) Chaque individu a le choix de faire du bien ou du mal à la planète. (iii) On devrait respecter plus notre planète en réduisant le transport des produits. (iv) J’accepte un prix élevé pour les choses produites d’une façon respectueuse de la terre. Il faut planter des arbres. Passage 6 Préparez-vous pour l’été, baskets aux pieds ! Pour vous lancer dans une remise en forme pour l’été, pourquoi ne pas opter pour la course à pied ? Pour retrouver la forme, prévoyez dans votre planning hebdomadaire trois séances d’une demi-heure de jogging. Ce n’est pas grand-chose et pourtant, pour retrouver votre souffle et contribuer à la bonne marche de votre organisme, il n’y a rien de tel ! Pour cela, commencez par vous échauffer avec une marche dynamique puis courez doucement pendant dix minutes. Accélérez ensuite progressivement et courez à votre rythme. Il ne s’agit pas d’une course contre la montre. Après chaque séance sportive, détendez-vous sous la douche. C’est le meilleur moyen pour réguler la température du corps. Pour les plus courageux, l’idéal est de terminer par un jet d’eau fraîche sur les jambes. Il aura pour effet d’activer la circulation sanguine et donc la respiration. Ou bien, offrez-vous un massage : c'est idéal pour faire retomber votre tension artérielle et votre rythme cardiaque. 8"
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6FR02-JUN13-05.png",
+    "size": [
+     879,
+     2245
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6FR02-JUN13-05-ms.png",
+    "ms_size": [
+     1010,
+     178
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Read the above passage and answer the questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "According to the passage, how often should one go jogging?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "After the warm-up phase, what should take place?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What is said to justify the advice to run at a speed which is personally comfortable?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "How does cold water aid recovery after jogging?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Why is a massage recommended after exercise? Passage 7 Pour une relance de l’emploi, le Québec injecte 30 millions de plus à Montréal Montréal ayant plus de difficultés que d’autres régions à retrouver les emplois perdus durant la récession, le gouvernement québécois annonce des mesures touchant la formation et les compétences professionnelles des chômeurs. C’est une somme de 30 millions qui sera ajoutée sur deux ans aux mesures déjà annoncées dans le plan de la relance de l’emploi, publié hier par le ministre de l’Emploi et du Travail, Sam Hamad, et la ministre de l’Immigration et des Communautés culturelles, Yolande James. Le ministre Hamad a rappelé qu’il y avait encore une différence énorme entre les besoins du marché du travail et les compétences des travailleurs disponibles, bien qu’on connaisse le problème depuis des années. Selon le ministre, parmi l’ensemble des régions administratives du Québec, la ville de Montréal a été la plus touchée par les pertes d’emplois car près des deux tiers des emplois perdus dans la province ont été recensés sur son territoire. La ville de Québec a retrouvé 100 % des emplois perdus durant la récession, alors que Montréal n’en a récupéré que 50 %, soit 19 000 sur 38 000 emplois perdus. Le ministre Hamad a avancé quelques raisons qui pourraient expliquer cette différence, notamment l’importance de l’industrie pharmaceutique à Montréal, une industrie où il y a eu beaucoup de pertes d’emplois. Diverses mesures seront donc mises en avant, visant à développer les compétences des travailleurs, à multiplier les stages et à soutenir les chercheurs d’emploi. Chaque nouvel immigré au Québec sera aidé par un employé de l’agence du travail jusqu’à ce qu’il soit sur le marché du travail. Cette aide est nouvelle en termes d’approche, parce que le ministre Hamad veut s’assurer que cet immigré ait toute la formation nécessaire, les compétences et surtout la chance de trouver un emploi. La ministre James, de son côté, a expliqué que les mesures d’accompagnement toucheront plus particulièrement les immigrés, qui se trouvent souvent pris dans le cercle vicieux : pas d’emploi sans expérience et pas d’expérience sans emploi. 10"
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11
+    ],
+    "img": "L-6FR02-JUN13-06.png",
+    "size": [
+     879,
+     1408
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6FR02-JUN13-06-ms.png",
+    "ms_size": [
+     1010,
+     1682
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Répondez en français aux questions suivantes, en utilisant le plus possible vos propres mots.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Comment est le taux de chômage à Montréal par rapport aux autres régions québécoises ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Comment est-ce qu’on améliorera le plan de relance de l’emploi ?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Qu’est-ce qui manque souvent aux demandeurs d’emploi ?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Sans citer les chiffres, décrivez la situation à Montréal mentionnée dans le cinquième paragraphe."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Pourquoi l’industrie pharmaceutique est-elle si importante en ce qui concerne le chômage à Montréal ?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Comment essaiera-t-on d’aider les immigrés à trouver un emploi dès leur arrivée à Montréal ? Donnez un détail."
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "Expliquez en vos propres mots le cercle vicieux dans lequel se retrouvent souvent les immigrés. TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "L-6FR02-JUN13-07.png",
+    "size": [
+     879,
+     761
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6FR02-JUN13-07-ms.png",
+    "ms_size": [
+     1010,
+     2792
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN13-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Passage 8 « Dix jours sans écran » …sans télé, sans ordinateur, sans portable… ? Selon une statistique, de nombreux jeunes luxembourgeois passent plus de temps devant l’écran qu’à faire toute autre activité, y compris aller au collège. Résultats : une vie sédentaire, un taux d’obésité en hausse, et une influence souvent négative des images sur beaucoup de jeunes. Donc, dans une centaine d’établissements luxembourgeois, des jeunes participent au défi « Dix jours sans écran » : dix jours sans télé, sans ordinateur, sans portable. Le but : encourager les jeunes à faire d’autres activités. Vous écrivez une lettre à votre correspondant(e) luxembourgeois(e) qui participe à ce défi. Écrivez entre 200 et 220 mots en français . Vous devez mentionner les points suivants : • Si vous aimeriez passer dix jours sans écran • Si vous trouvez que l’écran a une influence plutôt négative sur les jeunes • Ce qu’on pourrait faire pour encourager les jeunes à découvrir d’autres activités • À part la télé, l’ordinateur et le portable , un appareil qui vous est indispensable 12 TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14
+    ],
+    "img": "L-6FR02-JUN13-08.png",
+    "size": [
+     879,
+     774
+    ],
+    "ms_page": 21,
+    "ms_img": "L-6FR02-JUN13-08-ms.png",
+    "ms_size": [
+     1010,
+     343
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR02",
+  "series": "JUN14",
+  "qp": "LEG-6FR02-QP-JUN14.pdf",
+  "ms": "LEG-6FR02-MS-JUN14.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6FR02-JUN14-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, il s’agit d’un incident dans une centrale nucléaire. Cochez la bonne réponse. L’incident dans cette centrale nucléaire a eu lieu… A le matin B l’après-midi C la nuit (ii) Suite à cet incident, deux employés ont été… A condamnés B tués C blessés (iii) La centrale nucléaire de Fessenheim existe depuis… A les années 60 B les années 70 C les années 90 (iv) Selon le passage, l’opposition récente vient avant tout… A de l’étranger B d’Alsace C de Fessenheim Passage 2 : La nuit de l’eau à Calais"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR02-JUN14-01.png",
+    "size": [
+     794,
+     814
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN14-01-ms.png",
+    "ms_size": [
+     1010,
+     79
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, on parle d’une soirée à la piscine Ranson à Calais. Cochez les 4 bonnes réponses. A Le Club de natation de Calais a collecté des fonds pour une organisation caritative lors de la nuit de l’eau. B Il était essentiel d’avoir déjà pratiqué les sports offerts ce soir-là. C On pouvait essayer un sport pour la première fois lors de la nuit de l’eau. D Les participants ont été contents de la somme d’argent collectée. E Le Club de natation de Calais a bénéficié financièrement de la nuit de l’eau. F Il y avait deux séances séparées, une pour les adultes et une pour les petits. G Le Club de natation de Calais trouvera ses adversaires uniquement dans le département où se situe Calais. H Les nageurs calaisiens rencontreront bientôt de nouveaux adversaires. Passage 3 : Les jeunes et l’offre d’alcool"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6FR02-JUN14-02.png",
+    "size": [
+     794,
+     614
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN14-02-ms.png",
+    "ms_size": [
+     1010,
+     53
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Dans ce passage, il s’agit de la loi qui interdit l’offre d’alcool à volonté. Complétez les phrases suivantes selon le sens du passage en choisissant un mot ou une expression ci-dessous : La loi de 2009 a comme objectif d’ (a) ........................................................................................... les bars où l’alcool est gratuit. Maintenant, certains bars ont introduit un système où une somme",
+    "subs": [
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "organisateurs étudiants contrôlent de façon (c) ........................................................................................... ceux qui peuvent entrer dans le bar. Une fois à l’intérieur, il est très facile de demander aux organisateurs qu'ils vous (d) ........................................................................................... plus de consommations. vendent offrent exorbitante éliminer minime rigoureuse superficielle introduire Passage 4 : Les rencontres de Julien Dorol, un jeune photographe qui voyage au Laos"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6FR02-JUN14-03.png",
+    "size": [
+     794,
+     554
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN14-03-ms.png",
+    "ms_size": [
+     1010,
+     277
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Dans ce passage, il s’agit des rencontres que Julien Dorol a faites. Il place la rencontre humaine au cœur de son travail. Répondez aux questions en français .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Julien, que voulait-il accomplir en lisant beaucoup ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "À part lire des livres, comment Julien, a-t-il fait des progrès ?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "En plus de parler un peu leur langue, que faisait Julien pour communiquer avec les Laotiens ?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Qu'est-ce que Julien évitait d’apporter quand il rencontrait les gens ?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Comment certains photographes occidentaux manquaient-ils de respect aux Laotiens ?"
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Que fait-il avant de demander aux Laotiens de les prendre en photo ? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6FR02-JUN14-04.png",
+    "size": [
+     794,
+     553
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN14-04-ms.png",
+    "ms_size": [
+     1010,
+     2010
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Lisez les passages et répondez aux questions : Passage 5 : Avez-vous diminué votre budget automobile ? Jeanne Avec les frais d’essence en hausse, j’essaie de rouler moins qu'avant. Je ne fais plus mes réparations chez un garagiste. Je m’informe sur les forums et j’achète ensuite les pièces sur Internet : ça coûte nettement moins cher. Richard J’ai besoin de ma voiture pour travailler donc je n’ai pas le choix de moins rouler. J’ai remarqué que le carburant et les péages ont nettement augmenté. Du coup, je ne prends plus l’autoroute aujourd’hui. Cela permet de compenser un peu avec la hausse du prix de l’essence. Claire Comme vétérinaire, mon véhicule est mon outil de travail. Je vais de ferme en ferme pour soigner les animaux et, si j’ai un problème mécanique, je ne peux pas travailler ou répondre à une urgence. Du coup, je vais depuis vingt ans chez le même garagiste et, au moindre souci, je lui confie ma voiture. Mathieu J’essaie de faire attention pour moins consommer d’essence : j’accélère un peu moins vite qu’avant, j’attends que le moteur chauffe. Avec ma femme, on préfère de plus en plus prendre le train, surtout quand il y a une vraie différence de prix. Chacune des affirmations suivantes correspond à ce que dit une des personnes. Cochez la bonne case. Jeanne Richard Claire Mathieu A J’ai tendance à privilégier les transports en commun. B Je ne fais jamais les réparations moi-même. C Je change ma façon de conduire. D Je fais des économies en choisissant les routes nationales et départementales. E Je me renseigne sur le web si mon véhicule ne marche pas. Passage 6 Les accompagnateurs du nouveau service Domicile-Train peuvent venir vous chercher à domicile pour vous installer à bord du TGV Un accompagnateur professionnel vient sur rendez-vous, à l’heure de votre choix, vérifie que tout est en ordre avant de fermer la maison. Il prend également en charge bagages ou animal de compagnie ; en gare, il peut faire de petites courses avant de composter votre billet et de vous accompagner à bord du TGV. Il suffit de téléphoner au moins sept jours avant votre départ. Si vous désirez modifier ou annuler votre demande, il faut le faire au moins quarante-huit heures avant le départ. Le coût dépend de votre lieu de résidence. À Paris, comptez soixante-cinq euros l’accompagnement, mais il faut payer un supplément si vous habitez à plus de trente kilomètres de la gare. Vous pouvez régler ce service TGV, en payant le plein tarif auprès de l’accompagnateur le jour même de votre départ mais, si vous payez à l’avance avec votre carte préfinancée, vous bénéficierez d’une réduction de 50 %."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6FR02-JUN14-05.png",
+    "size": [
+     794,
+     1931
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6FR02-JUN14-05-ms.png",
+    "ms_size": [
+     1010,
+     102
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Read the passage and answer the questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "What does the travel companion do as far as the customer’s house is concerned?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Besides helping the customer to board the train, in which two ways can the travel companion assist at the station?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Where necessary, what must be made more than forty-eight hours before the scheduled departure time?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Explain why some accompanied passengers pay more than sixty-five euros for the service."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Under what circumstances does the customer pay the full price for the service? Passage 7 Les restaurants universitaires (les restos-U) se modernisent Les restos-U se modernisent pour mieux accueillir les étudiants, leur offrir des lieux chaleureux et conviviaux, et offrir des repas de qualité. Ceci est le but que s'est fixé Renaud Poix, directeur du Crous de Picardie (Centre régional des œuvres universitaires et scolaires). Avec un budget de 3,38 millions d’euros, il gère les sept restaurants universitaires et les onze cafétérias implantés à Compiègne, Beauvais et Amiens, où il souligne le travail d’amélioration. Suite à une étude sur les habitudes alimentaires des étudiants, mais aussi sur le fonctionnement des restos-U, Renaud Poix propose de créer : des boutiques de proximité vendant des produits alimentaires bon marché susceptibles de composer un repas équilibré pour cinq euros. En plus, il y aurait des repas plus divers et riches en produits frais, salades ou poissons et des campagnes de sensibilisation avec animations pour inciter les étudiants à bien se nourrir. Cette étude considère également le fonctionnement des achats de produits bio. Il faut souvent aller loin pour en trouver et on gaspille beaucoup de carburant pour aller les chercher. Depuis longtemps, les achats du Crous de Picardie sont centralisés pour payer moins cher, mais on souhaiterait développer les achats, notamment en fruits et légumes, sur le plan local ce qui n’est pas toujours possible. Nous avons testé la nourriture servie au resto-U d’Amiens : au menu pour 2,90 euros, outre le choix entre huit entrées et sept desserts, en plat du jour il y avait une omelette au fromage de chèvre et du poulet avec des pommes de terre vapeur et petits pois. L’omelette au fromage de chèvre était copieuse, mais le poulet était accompagné d’une sauce orangée sans goût et de pommes de terre vapeur manquant un peu de cuisson. Rien à critiquer en ce qui concerne l’entrée à base de semoule ou la crème caramel en dessert. L’an dernier, 160 000 étudiants ont fréquenté quotidiennement ces établissements. Ils sont un peu moins d’année en année. Plusieurs causes : les tarifs, le pouvoir d’achat des étudiants s’est sérieusement affaibli et les professeurs ne respectent pas toujours les horaires, ce qui impacte sur l’heure du déjeuner."
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "L-6FR02-JUN14-06.png",
+    "size": [
+     794,
+     1254
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6FR02-JUN14-06-ms.png",
+    "ms_size": [
+     1010,
+     1155
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Répondez en français aux questions suivantes, en utilisant le plus possible vos propres mots.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Selon le premier paragraphe, comment les étudiants se sentiront-ils dans les restos-U modernisés ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Renaud Poix, qu’essaie-t-il de faire de son budget ?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Comment pourra-t-on composer un repas équilibré pour cinq euros ?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Qu’est-ce que le Crous aimerait faire pour développer ses achats ?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Si un étudiant prend le menu à 2,90 euros combien de plats reçoit-il ?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Comment aurait-on pu améliorer les pommes de terre ?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "« …les professeurs ne respectent pas toujours les horaires, ce qui impacte sur l’heure du déjeuner. » Selon le passage quel en est le résultat ? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "L-6FR02-JUN14-07.png",
+    "size": [
+     794,
+     598
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6FR02-JUN14-07-ms.png",
+    "ms_size": [
+     1010,
+     1908
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN14-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Passage 8 Rester connecté en vacances ? Pourquoi ne pas emmener son ordinateur et rester connecté sur son smartphone en vacances ? Dans leurs valises, 95 % des Français emportent au moins un objet high-tech et consacrent quatre heures par jour à surfer sur Internet, envoyer des mails ou rester pendus à leur smartphone. Cependant, impossible de profiter de son accès wi-fi de manière illimitée. En vacances, si on est équipé d’un ordinateur portable ou d’un smartphone, la connexion au Web passe par des hotspots ou des accès wi-fi payants. Vous écrivez un article pour le journal du lycée de votre correspondant(e) suisse pour exprimer vos opinions sur la technologie. Écrivez entre 200 et 220 mots en français . Vous devez mentionner les points suivants : • Votre moyen préféré de rester en contact avec vos ami(e)s • Ce qui influence en général votre usage d’Internet • Si vous êtes déjà parti(e) en vacances sans smartphone ou ordinateur • À part un objet high-tech , une chose qui vous serait indispensable en vacances TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6FR02-JUN14-08.png",
+    "size": [
+     794,
+     730
+    ],
+    "ms_page": 14,
+    "ms_img": "L-6FR02-JUN14-08-ms.png",
+    "ms_size": [
+     1010,
+     103
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR02",
+  "series": "JUN15",
+  "qp": "LEG-6FR02-QP-JUN15.pdf",
+  "ms": "LEG-6FR02-MS-JUN15.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6FR02-JUN15-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, il s’agit de ce qu’il faut faire quand il fait froid. Cochez la bonne réponse. Si Bernadette commence à avoir froid, elle… A fait des activités physiques B boit de l’alcool C allume le chauffage central (ii) Elle choisit toujours un repas chaud comme… A déjeuner B dîner C souper (iii) Selon elle, le plus important c’est de se couvrir… A les mains B les pieds C la tête (iv) La nuit, son appartement… A n’est pas chauffé B est chauffé de façon excessive C est chauffé de façon insuffisante 2 Passage 2 : Un téléphérique pour relier les stations de Grimentz et Zinal"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR02-JUN15-01.png",
+    "size": [
+     879,
+     904
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN15-01-ms.png",
+    "ms_size": [
+     690,
+     274
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Dans ce passage, on parle d’un nouveau téléphérique en Suisse romande. Cochez les 4 bonnes réponses. A Ce téléphérique sera le plus long de Suisse. B Ce téléphérique sera parmi les plus longs de Suisse. C On voudrait augmenter la gamme de sports d’hiver disponibles. D Les constructeurs ont obtenu un prêt pour installer le nouveau téléphérique. E Une des deux communes a fait don de l’argent nécessaire. F On voudrait attirer ceux qui ont de l’argent pour construire de nouveaux hôtels. G Grâce au téléphérique, les deux stations seront reliées pour la première fois. H Pour l’instant, une route relie les deux endroits. Passage 3 : \u0007Quatre jours de mobilisation pour nettoyer les plages, les lacs et les rivières"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6FR02-JUN15-02.png",
+    "size": [
+     879,
+     721
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN15-02-ms.png",
+    "ms_size": [
+     690,
+     71
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Dans ce passage, il s’agit d’une initiative pour nettoyer les plages. Complétez les phrases suivantes selon le sens du passage en choisissant un mot ci-dessous : L’objectif de cette initiative, c’est de rendre moins",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Océanes » auront lieu à l’échelle (b) ........................................................................................... , et beaucoup de gens se sont toujours associés à ces quatre jours de mobilisation: l’année dernière, il y avait des (c) ........................................................................................... de participants. Si on désire des"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "le site web. internationale sales milliers fonds touristiques centaines régionale conseils 4 Passage 4 : Les jeunes et les cabines de bronzage dans le Jura en Suisse"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6FR02-JUN15-03.png",
+    "size": [
+     879,
+     665
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR02-JUN15-03-ms.png",
+    "ms_size": [
+     690,
+     690
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Dans ce passage, il s’agit d’une modification de la loi dans le Jura en ce qui concerne les solariums. Répondez aux questions en français .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Comment est-ce que la modification de la loi améliorera la santé des jeunes ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Que fait le gouvernement national en ce moment ?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Que devront faire les gérants après la modification de la loi ?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Quel triste record la Suisse détient-elle ?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Combien de cas de mélanome de la peau y a-t-il en Suisse chaque année ?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Dans quelles circonstances les jeunes pourront-ils quand même utiliser les solariums ? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6FR02-JUN15-04.png",
+    "size": [
+     879,
+     661
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6FR02-JUN15-04-ms.png",
+    "ms_size": [
+     690,
+     1830
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Lisez les passages et répondez aux questions : Passage 5 : \u0007Et toi, aimes-tu faire tes devoirs ? Max Mon professeur nous donne beaucoup d’exercices de français et parfois, je les trouve très difficiles. Les devoirs le soir, ça prend du temps. Les professeurs ne se concertent pas entre eux, chacun donne des devoirs dans sa matière. Mais les devoirs permettent d’avoir de bonnes notes et de rester sérieux. Charlotte Les devoirs permettent de recommencer les exercices qu’on a faits en classe pour bien les connaître. Je vais à l’étude pendant une heure le soir, et à la maison mes parents vérifient ce que j’ai fait. Ce que je n’aime pas, ce sont les problèmes de maths. Julie J’aime bien les maths, mais j’ai parfois des problèmes avec le français. Le professeur ne nous donne pas de devoirs supplémentaires si les devoirs sont mal faits. Par contre, il faut les recommencer pendant la récréation. Alexandre Quand la cloche sonne, le professeur nous fait sortir trop vite, je n’ai pas toujours le temps de vérifier que j’ai tous mes cahiers. Je fais mes devoirs le soir à l’étude avec une copine. Quand je sors, il est 6 heures et on n’a pas le temps d’aller au parc. J’essaie de finir mon travail pendant la semaine, comme ça le weekend j’ai du temps pour aller sur Internet. 6 Chacune des affirmations suivantes correspond à ce que dit une des personnes. Cochez la bonne case. Max Charlotte Julie Alexandre A On inspecte mes devoirs quand je rentre de l’école. B On nous fait refaire les devoirs à l’école s’ils ne sont pas bons. C Mon idéal, c’est de ne pas avoir à faire de devoirs certains jours. D Pour ne pas surcharger les élèves, les professeurs devraient se consulter. E Les devoirs sont un bon moyen de renforcer les cours. Passage 6 « Souriez, vous êtes filmé. » Les webcams de la Ville de Bruxelles vous dévisagent Les webcams sont un outil de promotion très en vogue dans la Ville de Bruxelles et observer ce qui se passe peut aussi être amusant. La mairie a donc installé une webcam pour filmer la Grand’Place et une autre à Bruxelles les Bains. Cependant certains pensent que, comme on peut se reconnaître sur l’image, les organisateurs devraient avertir les gens. En effet, en zoomant, on peut facilement arriver à identifier une personne. Cela étonne Karine Lalieux, responsable de l’Informatique de la Ville de Bruxelles. « On ne risque rien. Avec la caméra de Bruxelles les Bains, on voulait absolument éviter qu’on puisse zoomer, étant donné la présence de jeunes enfants et de gens en tenue légère. L’internaute peut zoomer avec la webcam de la Grand’Place, mais on ne peut pas voir dans l’intérieur des maisons et on ne peut pas enregistrer les images. » La mairie de Bruxelles précise n’avoir reçu aucune plainte et juge qu’il serait peu esthétique de placer des avis aux abords de la Grand’Place. 8"
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6FR02-JUN15-05.png",
+    "size": [
+     879,
+     2320
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6FR02-JUN15-05-ms.png",
+    "ms_size": [
+     690,
+     355
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Read the above passage and answer the questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Give one reason why webcams have been introduced in Brussels to film what goes on."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "What should happen if individuals can be identified from the webcam images?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Give one reason for disabling the zoom function on the webcam at Bruxelles les Bains."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "With regard to the Grand’Place webcam, in which way is privacy guaranteed?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Describe the public response to the installation of webcams. Passage 7 Les magasins frontaliers préférés des Français en Belgique Vous demandez-vous où, en un seul voyage, vous pouvez acheter de la bière, des chocolats et des décorations de Noël de première qualité ? En Belgique bien sûr ! Et sachez que pour nos voisins belges, fêtes de fin d’année riment avec Français. Du côté de Ploegsteert, près d’Armentières, les cartes de crédit utilisées sont pratiquement toutes françaises. Quel amateur de bière ne connaît pas Vanuxeem à Ploegsteert ? Ce supermarché exporte ses boissons dans le monde entier et réalise un tiers de son chiffre d’affaires sur son site de la route d’Armentières. Cette semaine, l’entreprise fourmillait d’activités. Dix personnes ont été embauchées pour cette période de fêtes. Au magasin, 80 % des clients sont des Français. À Noël, on vend beaucoup de coffrets, de paniers, mais aussi des bouteilles de deux ou trois litres. Les ventes augmentent de 30 %. Même ambiance, ou presque, trois cents mètres plus loin, à la chocolaterie Au Caprice. Là, Esther Roland propose des chocolats artisanaux. Et dans l’arrière- boutique où les confiseries sont préparées… pas de répit ! Elles sont trois, mains gantées, à remplir les boîtes. Une autre les ferme et les enrubanne. Sans les Français, l’entreprise d’Esther n’existerait plus. Les clients viennent de la région lilloise, du Nord et du Pas-de-Calais. Esther expédie également des colis à des gens du Sud qui sont venus voir leur famille, ont goûté au chocolat et en redemandent. Esther fait autant de chiffre d’affaires pendant ce mois de décembre que pendant le reste de l’année, mais elle refuse de quantifier. Luc Delforge gère deux magasins de chocolat. Il tient à rappeler que son personnel est issu de Ploegsteert. Il vend des chocolats 100 % cacao faits à Bruxelles et, non sans fierté, dit qu’en Belgique, les gens indiquent sa chocolaterie pour parler du chocolat de bonne qualité. Comme Esther Roland, il avoue que sans la clientèle française ce serait plus compliqué. Il réalise 70 % des ventes de l’année en décembre. Mais ses plus grosses ventes se font pendant les dix jours avant Noël car les gens achètent de plus en plus tard. Alors, il ne faut pas qu’il fasse du brouillard ou qu’il neige… 10"
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11
+    ],
+    "img": "L-6FR02-JUN15-06.png",
+    "size": [
+     879,
+     1396
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6FR02-JUN15-06-ms.png",
+    "ms_size": [
+     690,
+     1175
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Répondez en français aux questions suivantes, en utilisant le plus possible vos propres mots.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Que peut-on conclure sur la nationalité des clients à partir des cartes de crédit utilisées ?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "\u0007Quel serait l’impact sur le supermarché Vanuxeem s’il n’avait pas un site à Ploegsteert ?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Expliquez l’impact de la période des fêtes sur le marché de l’emploi dans cette région."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Comment les chocolats sont-ils présentés à la vente ?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "En utilisant vos propres mots, comparez le chiffre d’affaires d’Esther au mois de décembre et celui du reste de l’année."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Selon Luc, qu’est-ce que les gens pensent de son chocolat ?"
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "Pour Luc, quelle est l’importance des dix jours qui précèdent Noël ?"
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "Dans quelles circonstances le chiffre d’affaires de Luc pourrait-il baisser brusquement ? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "L-6FR02-JUN15-07.png",
+    "size": [
+     879,
+     804
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6FR02-JUN15-07-ms.png",
+    "ms_size": [
+     690,
+     2482
+    ]
+   },
+   {
+    "id": "L-6FR02-JUN15-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Passage 8 Un nouveau rythme scolaire favorisant le sport Dès la rentrée de septembre, dans une centaine de collèges et lycées, le ministre de l’Éducation Nationale a l’intention d’essayer un nouveau rythme scolaire favorisant le sport. Dans trois établissements par région, les élèves auront cours le matin et se consacreront à des activités sportives l’après-midi. Selon le ministre, dans les pays où l’on a introduit ce genre de système, il y a eu des résultats positifs en matière d’absentéisme scolaire et de réduction de la violence à l’école. Vous écrivez une lettre au ministre de l’Éducation Nationale pour lui expliquer ce que vous pensez de cette initiative qui favorise le sport dans les établissements scolaires. Écrivez entre 200 et 220 mots en français . Vous devez mentionner les points suivants : • Si vous faites du sport dans votre établissement • Ce que vous pensez de l’idée de passer chaque après-midi à faire du sport • À part le bénéfice de rester en forme , expliquez un avantage de faire du sport • Un autre changement au programme scolaire que vous aimeriez introduire 12 14 16 TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "img": "L-6FR02-JUN15-08.png",
+    "size": [
+     879,
+     1279
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6FR02-JUN15-08-ms.png",
+    "ms_size": [
+     690,
+     470
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR04",
+  "series": "JUN12",
+  "qp": "LEG-6FR04-QP-JUN12.pdf",
+  "ms": "LEG-6FR04-MS-JUN12.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6FR04-JUN12-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into French . After a very hard winter everyone is waiting impatiently for the arrival of spring. Because of the dreadful conditions many people found it hard to get to work. Although young people, especially those who live in the country, enjoyed themselves by playing in the snow, because their schools had been shut, the elderly had great difficulties. They could not go out to buy provisions and often they did not have enough money to heat their houses sufficiently. Let’s hope that the summer will be more pleasant. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR04-JUN12-01.png",
+    "size": [
+     794,
+     318
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR04-JUN12-01-ms.png",
+    "ms_size": [
+     1010,
+     53
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN12-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Regardez cette image. Racontez une histoire basée sur cette photo."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Continuez cette histoire en utilisant les temps du passé. Un taxi s’est arrêté devant le cinéma Les Trois Luxembourg où je l’attendais. Mayliss a manqué glisser sur la chaussée en claquant la portière. Elle s’est précipitée vers moi, les yeux affolés. Elle avait pleuré."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Écrivez un article de journal intitulé : Deux prisonniers s’évadent de la prison de St Martin en Retz Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Au cours des dernières années, l’espérance de vie a beaucoup augmenté et elle continuera à monter sans doute, mais est-ce nécessairement une bonne chose ? Justifiez votre réponse."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Pensez-vous qu’il soit plus important de ressembler aux autres ou de se distinguer d’eux ? Expliquez votre réponse."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "« Dans une société équitable, ce sont ceux qui travaillent le plus qui devraient gagner le plus. » Jusqu’à quel point partagez-vous ce point de vue ?"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "« Ceux qui recommandent un mode de vie sain voudraient tout simplement nous priver de tous les plaisirs de la vie. » Êtes-vous d’accord avec cette opinion ? Expliquez votre réponse. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6FR04-JUN12-02.png",
+    "size": [
+     794,
+     1439
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR04-JUN12-02-ms.png",
+    "ms_size": [
+     1010,
+     106
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN12-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Zone géographique",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Décrivez quelques traditions associées à la région que vous avez étudiée. Jusqu’à quel point ces traditions sont-elles importantes aujourd’hui ? Étude historique"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Quel personnage associé à la période que vous avez étudiée trouvez-vous le plus intéressant ? Expliquez votre réponse. Aspects de la société francophone contemporaine"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Décrivez un développement social ou politique dans la société francophone contemporaine. Évaluez diverses réactions à ce développement. Littérature et arts"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "On dit qu’un vrai héros n’est ni tout à fait bon ni tout à fait mauvais. Choisissez un personnage dans l’œuvre que vous avez étudiée et examinez son caractère en vous référant à ce jugement. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b) Question 3 (c) Question 3 (d) TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6FR04-JUN12-03.png",
+    "size": [
+     794,
+     842
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR04-JUN12-03-ms.png",
+    "ms_size": [
+     1010,
+     260
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR04",
+  "series": "JUN13",
+  "qp": "LEG-6FR04-QP-JUN13.pdf",
+  "ms": "LEG-6FR04-MS-JUN13.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6FR04-JUN13-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into French . Poverty is a problem which affects the whole world. Although in the West we see homeless people asking for money in the streets, the situation is much worse in the Third World. Recently we have again seen on the television disturbing images of people suffering from malnutrition. ‘We shall try to provide them with the things they need, such as food, drinking water and medicine’, said the head of a well-known charity. ‘In the short term this is all we can do’, he added. 2 Total for Section A = 10 marks"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-6FR04-JUN13-01.png",
+    "size": [
+     879,
+     507
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN13-01-ms.png",
+    "ms_size": [
+     1010,
+     230
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN13-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Regardez cette image. Racontez l’histoire de ce jeune."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Continuez cette histoire en utilisant les temps du passé. Après le pont Saint-Louis j’ai compris qu’il se passait quelque chose d’anormal. — Vous ne pouvez pas aller plus loin, m’a averti un policier en faction au carrefour. — Je vais rue Budé, ai-je dit avec aplomb. — Raison de plus. Un appartement est en feu là-bas. — Au combien ? — Au 9, troisième étage. Les voisins ont donné l’alerte. — C’est chez moi ! ai-je crié."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Écrivez un article de journal intitulé : Vol de bijoux à Rosay-sur-Lieure Pour entrer dans la maison et voler la vieille dame, le malfaiteur dit qu’il a perdu son chien. 4 Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Les propriétaires de petits magasins sont une espèce en voie de disparition. À votre avis, est-ce une chose à regretter ou à applaudir ? Expliquez votre réponse."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Il faut arrêter les progrès scientifiques et technologiques, car ils nous apportent plus de soucis que de bienfaits. Jusqu’à quel point êtes-vous d’accord ?"
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "Les deux sexes ne sont pas faits pour se comprendre. L’amitié entre les filles et les garçons est-elle alors possible ? Expliquez votre réponse."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "‹‹ Les vacances, c’est pour ne rien faire. ›› Que pensez-vous de cette déclaration ? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "6 8 TOTAL FOR SECTION B = 45 MARKS 10"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-6FR04-JUN13-02.png",
+    "size": [
+     879,
+     2360
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN13-02-ms.png",
+    "ms_size": [
+     1010,
+     71
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN13-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Cet essai doit se rapporter à la société ou à la culture d’un pays ou d’une communauté francophone. Zone géographique",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Quels sont les principaux secteurs économiques de la région que vous avez étudiée ? Lequel est le plus important, à votre avis ? Étude historique"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Décrivez un événement qui a eu un grand impact sur la vie des gens ordinaires pendant la période que vous avez étudiée. Quelles en ont été les conséquences ? Aspects de la société francophone contemporaine"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "‹‹ La société évolue de façon inattendue. ›› Choisissez un aspect de la société francophone que vous avez étudié. Jusqu’à quel point cet aspect illustre-t-il cette opinion ? Littérature et arts"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Décrivez et commentez le style de l’œuvre que vous avez étudiée. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b) Question 3 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "12 14 TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6FR04-JUN13-03.png",
+    "size": [
+     879,
+     1294
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN13-03-ms.png",
+    "ms_size": [
+     1010,
+     66
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR04",
+  "series": "JUN14",
+  "qp": "LEG-6FR04-QP-JUN14.pdf",
+  "ms": "LEG-6FR04-MS-JUN14.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6FR04-JUN14-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into French . For several years now many countries have known extreme weather conditions: strong winds, torrential rain, periods of drought. Some scientists claim that these events prove that global warming exists, whereas others say that they are merely natural phenomena. It seems that the two groups cannot agree. Perhaps someone will be able to tell us soon if we need to worry or not. Whatever is the truth, if we take measures to protect the environment, our world will become cleaner and more pleasant. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR04-JUN14-01.png",
+    "size": [
+     794,
+     318
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6FR04-JUN14-01-ms.png",
+    "ms_size": [
+     1010,
+     578
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN14-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Regardez cette image. Racontez une histoire basée sur cette photo."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Continuez cette histoire en utilisant les temps du passé. Ensuite, comme chaque année, je suis partie un mois en Dordogne, chez mes grands- parents. À la fin de l’été mon père est venu me rejoindre, il avait des choses importantes à me dire."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Écrivez un article de journal intitulé : 5,4 kg d’héroïne saisis par les policiers de Saint-Lô Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Réseaux sociaux – amis ou ennemis ?"
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "‘Alors que les pays occidentaux ont beaucoup de problèmes chez eux, il est ridicule de continuer à fournir de l’aide aux autres.’ Que pensez-vous de cette affirmation ?"
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "Croyez-vous que l’objectif principal de la TV devrait être d’instruire plutôt que de divertir ? Justifiez votre réponse."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "‘Le seul moyen de combattre le crime c’est d’imposer des punitions sévères.’ Qu’en pensez-vous ? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-6FR04-JUN14-02.png",
+    "size": [
+     794,
+     1626
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN14-02-ms.png",
+    "ms_size": [
+     1010,
+     32
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN14-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Cet essai doit se rapporter à la société ou à la culture d’un pays ou d’une communauté francophone. Zone géographique",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Jusqu’à quel point la région que vous avez étudiée a-t-elle été affectée par des changements sociaux ou politiques récents ? Étude historique"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Quel développement pendant la période que vous avez étudiée a été le plus difficile ou le plus facile à accepter pour la population ? Justifiez votre réponse. Aspects de la société francophone contemporaine"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Décrivez et commentez un aspect social ou politique de la société francophone contemporaine. Littérature et arts"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Choisissez une scène de l’œuvre que vous avez étudiée qui vous semble bien illustrer un thème de l’œuvre. Décrivez-la et dites pourquoi elle est importante de ce point de vue. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b) Question 3 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6FR04-JUN14-03.png",
+    "size": [
+     794,
+     895
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN14-03-ms.png",
+    "ms_size": [
+     1010,
+     273
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6FR04",
+  "series": "JUN15",
+  "qp": "LEG-6FR04-QP-JUN15.pdf",
+  "ms": "LEG-6FR04-MS-JUN15.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6FR04-JUN15-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into French . My parents want me to go to university. When I asked him for advice, my father recommended to me the town in the north of the country where he studied chemistry about thirty years ago. However, I think it would be better for me to get a job immediately and earn some money. There is no doubt that it is difficult to find the money for three years of university studies. A letter which I received from my cousin in Australia gave me information about openings over there. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6FR04-JUN15-01.png",
+    "size": [
+     794,
+     314
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN15-01-ms.png",
+    "ms_size": [
+     689,
+     376
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN15-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Regardez cette image. Racontez une histoire basée sur l’image."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Continuez cette histoire en utilisant les temps du passé. — Il est comme ça depuis quand ? a demandé le médecin en rangeant son stéthoscope dans sa sacoche. — Il est rentré à midi, a dit Germaine. Il avait l’air normal. Puis, on est passés à table. Il a mangé un peu et tout d’un coup, il a couru vomir dans les toilettes. — Je ne vois pas ce qu’il a, a avoué le docteur."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Écrivez un article de journal intitulé : Manifestation à Nantes Ils sont des milliers à protester contre le projet d’aéroport Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Les jeunes se montrent de plus en plus fascinés par la célébrité. À votre avis, est-ce une bonne ou une mauvaise chose ? Justifiez votre réponse."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "« Tout le monde devrait avoir le droit d’avoir un enfant ». Que pensez-vous de cette opinion ?"
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "« Les œuvres d’art et les trésors architecturaux devraient être rendus à leur pays d’origine ». Jusqu’à quel point êtes-vous d’accord ?"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "Pour protéger l’environnement, il faut avant tout repenser nos attitudes envers les transports. Qu’en pensez-vous ? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-6FR04-JUN15-02.png",
+    "size": [
+     794,
+     1502
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN15-02-ms.png",
+    "ms_size": [
+     689,
+     258
+    ]
+   },
+   {
+    "id": "L-6FR04-JUN15-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Répondez en français à une des questions suivantes. Écrivez entre 240 et 270 mots . Cet essai doit se rapporter à la société ou à la culture d’un pays ou d’une communauté francophone. Zone géographique",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Décrivez un personnage important qui a eu un impact dans la région que vous avez étudiée. Évaluez son influence. Étude historique"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Décrivez et commentez l’impact d’un problème politique ou social sur la population pendant la période que vous avez étudiée. Aspects de la société francophone contemporaine"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Choisissez un aspect de la société francophone contemporaine. Jusqu’à quel point cet aspect a-t-il soulevé des controverses parmi certains secteurs de la société ? Littérature et arts"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Où se passe l’action de l’œuvre que vous avez étudiée ? Croyez-vous que cet aspect de l’œuvre soit bien illustré par l’auteur ou le directeur ? Justifiez votre réponse. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b) Question 3 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6FR04-JUN15-03.png",
+    "size": [
+     794,
+     878
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6FR04-JUN15-03-ms.png",
+    "ms_size": [
+     689,
+     189
+    ]
+   }
+  ]
+ }
+]
