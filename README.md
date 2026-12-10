@@ -25,7 +25,7 @@ Real Pearson papers, mark schemes and reports are © Pearson and linked for priv
 
 ## Old-specification papers
 
-Questions from the Edexcel GCE French (6SP02 reading, 6SP04 translation, 2011-2016) papers that still test the current specification sit beside the current ones:
+Questions from the Edexcel GCE French (6FR02 reading, 6FR04 translation, 2012-2015) papers that still test the current specification sit beside the current ones:
 on the topic pages, in an "Older specification papers" section of past.html with one page per paper in `site/old/`,
 and in the paper builder (its old-specification select: current papers first, old ones fill gaps, by default).
 The old PDFs are linked at their source, not copied. Pearson no longer hosts these question papers, so they come from the exampaperspractice.co.uk mirror. Listening (no recordings), stimulus writing and the free essays are left out (DROP_Q).
