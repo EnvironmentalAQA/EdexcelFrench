@@ -37,7 +37,7 @@ TR_CAPS = [
 
 DEEP = [
     dict(topic="france-occupee", title="L'Occupation : la chronologie",
-         intro="Theme 4 essays need <b>precise dates</b> and a judgement. Step through the years from defeat to Liberation.",
+         intro="Theme 4 is tested in Paper 1 (listening and reading) and in the speaking discussion (the Paper 2 essays are on your works). Speaking answers need <b>precise dates</b> and a judgement. Step through the years from defeat to Liberation.",
          blocks=[
              ("anim", "La France 1939–1945", TL, TL_CAPS),
              ("table", ["Pour évaluer", "Exemple"], [
