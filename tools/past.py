@@ -579,7 +579,7 @@ def main():
                             mregs = mregs[:4]
                         if crops:
                             item["ms_img"] = f"{item['id']}-ms.png"
-                            item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=msdoc[0].rect.width - 25, zoom=1.3)
+                            item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=max(msdoc[g[0]].rect.width for g in mregs or [(0,)]) - 25, zoom=1.3)
                         if pdfdata and qn != essay_q:
                             pms = print_regions_ms(msdoc, mregs, qn)
             if pq:
