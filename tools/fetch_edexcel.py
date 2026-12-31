@@ -45,7 +45,7 @@ FILES = [
     ("B2:Question-Paper-A-Level-Unit-3-9FR003-June-2018-CV", "03-CB-JUN18"), ("B2:Question-Paper-A-Level-Unit-3-9FR003-June-2018-TV", "03-TB-JUN18"),
     ("B2:9FR0-01-Transcript-A-Level", "01-TR-JUN18"),
 ]
-AUDIO = {"JUN25": "9fr0-01-recording-2506.mp3", "JUN24": "9fr0-01-recording-2406.mp3", "JUN23": "9fr0-01-recording-2306.mp3",
+AUDIO = {"JUN25": "9fr0-01-recording-2506.mp3", "JUN24": "9fr0-01-recording-2406.mp3", "JUN23": "9fr0-01-recording-2306.mp3", "JUN22": "9fr0-01-recording-tracked-2206.zip",
          "NOV21": "9FR0_01_Recording_2111.mp3", "OCT20": "9FR0_01_recording_20201217.mp3", "JUN18": "B2:9FR0_01_aud_1806.mp3"}
 # June 2022 has only the zipped tracked recording; it is linked as a zip.
 ZIPAUDIO = {"JUN22": "9fr0-01-recording-tracked-2206.zip"}
