@@ -38,7 +38,7 @@ OFFSPEC = [
 ]
 QWORD = True    # 6FR04 labels its questions "Question 1"
 # Each reading text ("Texte 5 ...") is printed before its question: it starts that question
-HEADINGS = r"^(SECTION [A-C]\b|Texte \d+\b)"
+HEADINGS = r"^(SECTION [A-C]\b|Texte \d+\b|Passage \d+\b)"
 # 6FR02: questions 1-4 are listening (the recordings are not available) and 8 is a stimulus-based article, which 9FR0
 # does not set; 6FR04: questions 2-3 are free creative/discursive and research essays, which 9FR0 replaced with essays
 # on set works.  What is left: the reading questions (on a 9FR0 theme) and the translations into French.
