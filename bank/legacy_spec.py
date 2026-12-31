@@ -38,6 +38,7 @@ OFFSPEC = [
 ]
 QWORD = True    # 6FR04 labels its questions "Question 1"
 # Each reading text ("Texte 5 ...") is printed before its question: it starts that question
+MS_STRONG_UNITS = ("6FR04",)   # its mark schemes number the translation chunks 1., 2., ... before the "Question 2" label
 HEADINGS = r"^(SECTION [A-C]\b|Texte \d+\b|Passage \d+\b)"
 # 6FR02: questions 1-4 are listening (the recordings are not available) and 8 is a stimulus-based article, which 9FR0
 # does not set; 6FR04: questions 2-3 are free creative/discursive and research essays, which 9FR0 replaced with essays
