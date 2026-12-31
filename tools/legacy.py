@@ -160,9 +160,10 @@ def parse_qp(path):
                 break
             W = l["W"]
             m = LABEL.match(l["first"]) if l["x"] < W * 0.2 else None
-            if HEADINGS and cur and not m and HEADINGS.search(l["t"]) and pending is None:
+            if HEADINGS and not m and HEADINGS.search(l["t"]) and pending is None:
                 pending = (pn, l["y"])
-                cur["end"] = pending
+                if cur:
+                    cur["end"] = pending
                 ctx = None
                 shared = bool(SHARED and SHARED.search(l["t"]))
             if m:
@@ -177,7 +178,7 @@ def parse_qp(path):
                 ok = not DOTS.match(rest) or rest == ""
                 if LAYOUT == "aqa" and rest and not letter:
                     ok = ok and len(rest) > 2 and rest[0].isupper() and l["x"] < W * 0.12
-                if ok and qx is not None and abs(l["x"] - qx) > 9:
+                if ok and qx is not None and abs(l["x"] - qx) > 12:
                     ok = False
                 if ok and cur and n == cur["q"] and not letter and rest == "":
                     cur["labels"].append((pn, number_box(page, l, n)))
@@ -186,6 +187,8 @@ def parse_qp(path):
                     if qx is None:
                         qx = l["x"]
                     if cur is None or n != cur["q"]:
+                        if cur is None and pending and len(pre_text) <= 250:      # instructions above the first question, not a source
+                            pending, pre_text, pre_pages = None, "", {}
                         if pending:
                             ctx = ({"start": pending, "end": (pn, l["y"]), "pages": {k: list(v) for k, v in pre_pages.items()}, "text": pre_text}
                                    if shared and len(pre_text) > 250 else None)
@@ -206,7 +209,7 @@ def parse_qp(path):
                             cur["parts"].append({"part": letter, "marks": 0, "text": ""})
                         part = cur["parts"][-1]
                     l = dict(l, t=rest)
-            if cur is None:
+            if cur is None and not pending:
                 continue
             if pending:
                 pg = pre_pages.setdefault(pn, [l["y"], l["y1"]])
@@ -276,6 +279,8 @@ def dotted_blanks(page, y0, y1):
                 if re.fullmatch(r"[\s.…_·]{4,}", t) or re.fullmatch(r"\d\s*[.…_]{6,}", t) or re.fullmatch(r"\[?Extra space\]?", t, re.I) \
                         or re.fullmatch(r"(Answer|answer)\s*[=:]?\s*[.…_]{6,}", t):
                     out.append((r.x0 - 1, r.y0 - 1, r.x1 + 1, r.y1 + 1))
+    if rot is not None:          # sideways pages are mark-scheme tables: no answer lines to paint out, and their rules must stay
+        return out
     W, H = page.rect.width, page.rect.height
     for d in page.get_drawings():
         r = d["rect"]
@@ -304,6 +309,7 @@ def regions(doc, q):
         else:
             last = max((l["y1"] for l in body(page, lines_of(page)) if l["y"] >= ys), default=None)
             drw = [d["rect"].y1 for d in page.get_drawings() if d["rect"].y0 >= ys and d["rect"].y1 < H * 0.94 and d["rect"].width < page.rect.width * 0.85]
+            drw += [i["bbox"][3] for i in page.get_image_info() if i["bbox"][1] >= ys and i["bbox"][3] < H * 0.94]
             if last is None and not drw:
                 continue
             ye = min(H * 0.945, max([last or 0] + drw) + 6)
@@ -373,12 +379,19 @@ def squeeze_img(img, keep_px):
     return img.crop((0, 0, img.width, min(img.height, last + 10)))
 
 
-def render(doc, regs, path, zoom=1.5, labels=None):
+def right_edge(page, ys, ye):
+    """Mark schemes run closer to the edge than question papers: far enough right to hold the text and table rules."""
+    W = page.rect.width
+    x = [l["x1"] for l in lines_of(page) if ys <= l["y"] < ye] + [r.x1 for d in page.get_drawings() for r in [d["rect"]] if r.y1 > ys and r.y0 < ye]
+    return max(W - 40, min(W - 8, max([v for v in x if v <= W], default=0) + 6))
+
+
+def render(doc, regs, path, zoom=1.5, labels=None, ms=False):
     ims = []
     for pn, ys, ye in regs:
         page = doc[pn]
         W = page.rect.width
-        x0, x1 = 26, W - 40
+        x0, x1 = 26, right_edge(page, ys, ye) if ms else W - 40
         pix = page.get_pixmap(clip=pymupdf.Rect(x0, ys, x1, ye), matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
         img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
         dr = ImageDraw.Draw(img)
@@ -446,14 +459,14 @@ def print_region(page, x0, x1, y0, y1, labels, blanks, zoom=2.0, keep_pt=16):
     return {"w": img.width, "h": img.height, "z": zoom, "d": printimg.encode(img), "l": out}
 
 
-def print_regions(doc, regs, labels):
+def print_regions(doc, regs, labels, ms=False):
     if printimg is None:
         return []
     out = []
     for pn, ys, ye in regs:
         page = doc[pn]
         here = [(x, y, w, h, "txt", None) for (lp, (x, y, w, h)) in labels if lp == pn and ys - 2 <= y < ye]
-        out.append(print_region(page, 30, page.rect.width - 40, ys, ye, here, dotted_blanks(page, ys, ye)))
+        out.append(print_region(page, 30, right_edge(page, ys, ye) if ms else page.rect.width - 40, ys, ye, here, dotted_blanks(page, ys, ye)))
     return out
 
 
@@ -461,7 +474,7 @@ def print_regions(doc, regs, labels):
 MSLAB = re.compile(r"^(?:Question\s*|Q\s*|No\.?\s*)?(\d{1,2})\s*(?:\.|\(\s*[a-z]|[a-z](?:[ivx]+)?\b|\s+(?-i:[A-Z][a-z])|$)", re.I)
 
 
-def parse_ms(path, qnums):
+def parse_ms(path, qnums, strong=False):
     """[(qn, page, y, label_box)] - where each question's rows start, chosen as the run of labels that best
     follows the question order (so guidance pages and numbers inside answers are skipped)."""
     doc = pymupdf.open(path)
@@ -469,6 +482,15 @@ def parse_ms(path, qnums):
     for pn in range(len(doc)):
         page = doc[pn]
         ls_ = body(page, lines_of(page))
+        # "Question" / "Number" / "1" stacked in a table cell: the lone digit can sit right of the 15% line body() uses
+        H = page.rect.height
+        allb = [l for l in lines_of(page) if H * 0.058 < l["y"] < H * 0.945]
+        for j, l in enumerate(allb):
+            if re.fullmatch(r"Question", l["t"], re.I) and l["x"] < l["W"] * 0.3:
+                for d in allb[j + 1:j + 4]:
+                    if re.fullmatch(r"\d{1,2}", d["t"]) and abs(d["x"] - l["x"]) < 6 and 0 < d["y"] - l["y"] < 40:
+                        cands.append((int(d["t"]), pn, l["y"], d))
+                        break
         for j, l in enumerate(ls_):
             if re.fullmatch(r"Question", l["t"], re.I) and j + 1 < len(ls_) and re.fullmatch(r"\d{1,2}", ls_[j + 1]["t"]) \
                     and ls_[j + 1]["y"] - l["y"] < 40:      # "Question" and its number on separate lines (a table cell)
@@ -478,6 +500,12 @@ def parse_ms(path, qnums):
                 m = MSLAB.match(l["first"]) or MSLAB.match(l["t"])
                 if m and not re.search(r"\b(19|20)\d\d\b|marks? scheme|\bmark\b.*\bfor\b", l["t"], re.I):
                     cands.append((int(m.group(1)), pn, l["y"], l))
+    if strong:
+        # numbered answer chunks ("1.", "2." rows of a translation grid) come before the real "Q02(a)" / "Question 2"
+        # labels: where a question has such a label, only that kind counts
+        isq = lambda c: re.match(r"^(Q\s*0?\d|Question\s*\d|\d{1,2}\s*\(\s*[a-z]\s*\))", c[3]["t"], re.I) is not None
+        sq = {c[0] for c in cands if isq(c)}
+        cands = [c for c in cands if isq(c) or c[0] not in sq]
     best = []
     for i, c in enumerate(cands):
         if c[0] != qnums[0]:
@@ -489,6 +517,28 @@ def parse_ms(path, qnums):
                 k += 1
         if len(seq) > len(best):
             best = seq
+    if not best and len(qnums) > 1:
+        # first question's rows carry no number (6SP04 June 2012): start it at the first "Question" column header
+        # that comes before the second question's label
+        for i, c in enumerate(cands):
+            if c[0] != qnums[1]:
+                continue
+            hdr = None
+            for pn in range(c[1] + 1):
+                for l in lines_of(doc[pn]):
+                    if re.fullmatch(r"Question(\s+number)?", l["t"], re.I) and l["x"] < l["W"] * 0.3 and (pn, l["y"]) < (c[1], c[2]):
+                        hdr = (qnums[0], pn, l["y"], l)
+                        break
+                if hdr:
+                    break
+            if hdr:
+                seq, k = [hdr, c], 2
+                for d in cands[i + 1:]:
+                    if k < len(qnums) and d[0] == qnums[k] and (d[1], d[2]) > (seq[-1][1], seq[-1][2]):
+                        seq.append(d)
+                        k += 1
+                best = seq
+                break
     out = []
     for qn, pn, y, l in best:
         out.append((qn, pn, y, number_box(doc[pn], l, qn)))
@@ -557,7 +607,7 @@ def main():
         msdoc, msl = (None, [])
         if fs.get("MS"):
             try:
-                msdoc, msl = parse_ms(os.path.join(SRC, fs["MS"]), qnums)
+                msdoc, msl = parse_ms(os.path.join(SRC, fs["MS"]), qnums, unit in getattr(_LS, "MS_STRONG_UNITS", ()))
             except Exception as e:
                 print(f"   MS error {unit} {series}: {e}")
         total = sum(q["marks"] for q in qs)
@@ -594,9 +644,9 @@ def main():
                 it["ms_page"] = mp + 1
                 if crops and mregs:
                     it["ms_img"] = iid + "-ms.png"
-                    it["ms_size"] = render(msdoc, mregs, os.path.join(IMG, it["ms_img"]), zoom=1.3)
+                    it["ms_size"] = render(msdoc, mregs, os.path.join(IMG, it["ms_img"]), zoom=1.3, ms=True)
                 if pdfdata and mregs:
-                    pms = print_regions(msdoc, mregs, [(mp, mbox)])
+                    pms = print_regions(msdoc, mregs, [(mp, mbox)], ms=True)
             if pq:
                 with open(os.path.join(PDFDATA, iid + ".json"), "w") as f:
                     json.dump({"q": pq, "ms": pms}, f, separators=(",", ":"))
